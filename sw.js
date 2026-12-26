@@ -1,4 +1,4 @@
-const C='lance-v5';
+const C='lance-v6';
 const E='lance-engine-17.1';
 const SHELL=['./','./index.html','./manifest.webmanifest','./icon-180.png','./icon-192.png','./icon-512.png'];
 const ENGF=['./engine/sf.js','./engine/sf.wasm','./engine/three.min.js','./engine/pecas3d.json'];
